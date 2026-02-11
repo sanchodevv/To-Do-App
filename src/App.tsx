@@ -13,7 +13,7 @@ function App() {
     })
     const [filter, setFilter] = useState<"all" | "active" | "completed">("all")
 
-    const [dark, setDark] = useState(false)
+   
 
 // useEfects
     useEffect(() => {
@@ -23,23 +23,6 @@ function App() {
 
 
 
-    useEffect(() => {
-  const theme = localStorage.getItem("theme")
-
-  if (theme === "dark") {
-    document.documentElement.classList.add("dark")
-  }
-}, [])
-
-const toggleDark = () => {
-  document.documentElement.classList.toggle("dark")
-
-  if (document.documentElement.classList.contains("dark")) {
-    localStorage.setItem("theme", "dark")
-  } else {
-    localStorage.setItem("theme", "light")
-  }
-}
 
 // functions
     const addTodo = () => {
